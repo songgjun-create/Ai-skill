@@ -4,7 +4,7 @@ description: 基于《穷查理宝典》查理·芒格投资哲学的股票投�
 agent_created: true
 ---
 
-# Investment Checklist（投资前检查清单）
+# 投资前检查清单
 
 ## 概述
 
